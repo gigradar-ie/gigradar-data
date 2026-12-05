@@ -1,0 +1,57 @@
+{
+  "fetched": "2026-12-05",
+  "generatedAt": "2026-12-05T08:59:33.695Z",
+  "total": 1965,
+  "sources": {
+    "ticketmaster": {
+      "status": "ok",
+      "rows": 1627,
+      "listed": 1614
+    },
+    "buttonfactory": {
+      "status": "ok",
+      "rows": 72,
+      "listed": 44
+    },
+    "dice": {
+      "status": "ok",
+      "rows": 14,
+      "listed": 11
+    },
+    "grandsocial": {
+      "status": "ok",
+      "rows": 18,
+      "listed": 16
+    },
+    "nch": {
+      "status": "ok",
+      "rows": 115,
+      "listed": 115
+    },
+    "skiddle": {
+      "status": "off",
+      "rows": 0,
+      "listed": 0
+    },
+    "sugarclub": {
+      "status": "ok",
+      "rows": 65,
+      "listed": 53
+    },
+    "whelans": {
+      "status": "ok",
+      "rows": 149,
+      "listed": 72
+    },
+    "workmans": {
+      "status": "ok",
+      "rows": 56,
+      "listed": 38
+    },
+    "manual": {
+      "status": "ok",
+      "rows": 2,
+      "listed": 2
+    }
+  }
+}
