@@ -1,0 +1,107 @@
+{
+  "fetched": "2026-12-26",
+  "generatedAt": "2026-12-26T05:43:37.147Z",
+  "total": 2657,
+  "sources": {
+    "ticketmaster": {
+      "status": "ok",
+      "rows": 1628,
+      "listed": 1615
+    },
+    "buttonfactory": {
+      "status": "ok",
+      "rows": 65,
+      "listed": 36
+    },
+    "cobblestone": {
+      "status": "ok",
+      "rows": 8,
+      "listed": 8
+    },
+    "dice": {
+      "status": "ok",
+      "rows": 12,
+      "listed": 8
+    },
+    "eventbrite": {
+      "status": "ok",
+      "rows": 358,
+      "listed": 355
+    },
+    "flypost": {
+      "status": "ok",
+      "rows": 9,
+      "listed": 5
+    },
+    "grandsocial": {
+      "status": "ok",
+      "rows": 18,
+      "listed": 15
+    },
+    "institches": {
+      "status": "ok",
+      "rows": 66,
+      "listed": 66
+    },
+    "nch": {
+      "status": "ok",
+      "rows": 116,
+      "listed": 116
+    },
+    "riam": {
+      "status": "ok",
+      "rows": 31,
+      "listed": 31
+    },
+    "skiddle": {
+      "status": "off",
+      "rows": 0,
+      "listed": 0
+    },
+    "soundhouse": {
+      "status": "ok",
+      "rows": 38,
+      "listed": 35
+    },
+    "sugarclub": {
+      "status": "ok",
+      "rows": 62,
+      "listed": 46
+    },
+    "ticketsolve-pavilion": {
+      "status": "ok",
+      "rows": 67,
+      "listed": 67
+    },
+    "ticketsolve-smockalley": {
+      "status": "ok",
+      "rows": 7,
+      "listed": 7
+    },
+    "ticketsolve-takeyourseats": {
+      "status": "ok",
+      "rows": 42,
+      "listed": 42
+    },
+    "ticketsolve-tradfest": {
+      "status": "ok",
+      "rows": 90,
+      "listed": 84
+    },
+    "whelans": {
+      "status": "ok",
+      "rows": 167,
+      "listed": 100
+    },
+    "workmans": {
+      "status": "ok",
+      "rows": 37,
+      "listed": 21
+    },
+    "manual": {
+      "status": "ok",
+      "rows": 0,
+      "listed": 0
+    }
+  }
+}
